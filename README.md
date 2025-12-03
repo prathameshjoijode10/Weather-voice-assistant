@@ -45,6 +45,7 @@ I have used the Livekit's agent-starter-react for frontend which runs on localho
 # Setup Instructions
 -Clone the repository
     git clone  https://github.com/prathameshjoijode10/Weather-voice-assistant.git
+    
     cd WEATHER
 
 -Create a virtual environment
@@ -57,6 +58,7 @@ I have used the Livekit's agent-starter-react for frontend which runs on localho
    `pip install -r requirements.txt`
 
 -Add .env file
+    
     LIVEKIT_URL=Your_Livekit_url   
     LIVEKIT_API_KEY=Your_Livekit_api_key   
     LIVEKIT_API_SECRET=Your_Livekit_api_secret
@@ -66,6 +68,7 @@ I have used the Livekit's agent-starter-react for frontend which runs on localho
     CARTESIA_API_KEY=your_api_key
 
 -Setup Frontend (agent-starter-react UI)
+   
     cd agent-starter-react
     npm i
 
